@@ -17,3 +17,8 @@ if __name__ == "__main__":
     # Now, we use the calculator tool we got earlier. This will start the calculator, which is a program 
     # that keeps running and doing math based on what we tell it.
     calculator()
+from app.app import App
+
+if __name__ == "__main__":
+    app_instance = App()
+    app_instance.start()
